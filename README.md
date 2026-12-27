@@ -1,5 +1,7 @@
 # Öğrenci Asistanı — İndir
 
+**Site:** https://hydraxwep.github.io/OgrenciAsistan-indir/
+
 Okul hayatını tek uygulamada toplayan, yapay zekâ destekli öğrenci asistanı.
 **Bağımsız bir öğrenci projesidir, resmî üniversite uygulaması değildir.** Bu sayfa test sürümünü denemek isteyenler içindir.
 
